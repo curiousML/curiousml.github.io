@@ -5,8 +5,8 @@ title: François HU
 tagline: Associate Professor & AI Researcher
 description: >-
   Personal site of François HU, Associate Professor in AI and Actuarial Science
-  at ISFA, Université Claude Bernard Lyon 1, and Head of the R&D AI Lab at
-  Milliman France. Research on trustworthy AI, algorithmic fairness, and
+  at ISFA, Université Claude Bernard Lyon 1, and Lead AI Researcher at
+  Ekimetrics. Research on trustworthy AI, algorithmic fairness, and
   statistical learning for insurance and finance.
 url: https://curiousml.github.io
 baseurl: ""
@@ -20,7 +20,7 @@ author:
   short_name: François
   role: Associate Professor & AI Researcher
   affiliation: ISFA, Université Claude Bernard Lyon 1
-  affiliation_2: R&D AI Lab, Milliman France
+  affiliation_2: Lead AI Researcher, Ekimetrics
   location: Paris, France
   photo: /images/photo_FH.png
   avatar: /images/francois_HU.jpeg
@@ -45,7 +45,7 @@ author:
   email: hu.faugon@gmail.com
   bio: >-
     I am Associate Professor in AI and Actuarial Science at ISFA, Université
-    Claude Bernard Lyon 1, and I lead the R&D AI Lab at Milliman France. My work
+    Claude Bernard Lyon 1, and Lead AI Researcher at Ekimetrics. My work
     sits at the intersection of statistical learning and trustworthy AI
     (fairness, interpretability, privacy), mostly applied to insurance and
     finance. I also teach at EPITA, Cnam and the Institut des Actuaires.

@@ -1,8 +1,8 @@
 # curiousml.github.io
 
 Personal website of **François HU**, Associate Professor in AI and Actuarial
-Science at ISFA (Université Claude Bernard Lyon 1) and Head of the R&D AI Lab at
-Milliman France.
+Science at ISFA (Université Claude Bernard Lyon 1) and Lead AI Researcher at
+Ekimetrics.
 Live at <https://curiousml.github.io>.
 
 Static site built with Jekyll and served by GitHub Pages. No build step is

@@ -12,18 +12,31 @@
     - "Lecturing on data science and actuarial machine learning in the MSc in Actuarial Science."
     - "Supervising student research projects at ISFA and ENSEA Abidjan."
 
-- period: "Since 2024"
+- period: "Since 2026"
+  role: "Lead AI Researcher"
+  org: "Ekimetrics"
+  org_url: https://www.ekimetrics.com/
+  location: "Paris"
+  summary: >-
+    Statistics and Bayesian statistics expert in the AI division, working on
+    generative AI and on responsible AI for social good.
+  highlights:
+    - "Bring statistical and Bayesian methods to the AI division's work."
+    - "Generative AI research and applications."
+    - "Responsible AI for social good."
+
+- period: "2024 to 2026"
   role: "Head of the R&D AI Lab"
   org: "Milliman France"
   org_url: https://fr.milliman.com/fr-fr/
   location: "Paris"
   summary: >-
-    Leading the AI Lab inside the R&D division of Alexandre Boumezoued, with a
+    Led the AI Lab inside the R&D division of Alexandre Boumezoued, with a
     focus on generative AI and trustworthy AI for insurance and finance.
   highlights:
     - "Set the research agenda for GenAI and trustworthy AI (fairness, interpretability, privacy)."
-    - "Build and lead the team turning research prototypes into client-facing work."
-    - "Bridge academic collaborations and applied actuarial practice."
+    - "Built and led the team turning research prototypes into client-facing work."
+    - "Bridged academic collaborations and applied actuarial practice."
 
 - period: "2022 to 2024"
   role: "Postdoctoral Researcher"

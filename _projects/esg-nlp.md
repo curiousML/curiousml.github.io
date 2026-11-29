@@ -56,8 +56,8 @@ is a way to find out where the disagreement actually lives.
 ## Status
 
 Work carried out during my postdoc at Université de Montréal, 2022 to 2024. The
-methodological thread continues in the R&D AI Lab at Milliman, where the same
-problem reappears as retrieval and extraction over regulatory and actuarial
+methodological thread continued in the R&D AI Lab at Milliman, where the same
+problem reappeared as retrieval and extraction over regulatory and actuarial
 documents. Nothing from this strand is published yet; when it is, it will be
 linked here and on the
 [research page]({{ '/research/' | relative_url }}).
