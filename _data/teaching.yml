@@ -269,8 +269,8 @@
           links:
             - { label: "Slides", url: "/teaching/ISFA/3_cours_RF_GBM.pdf", icon: pdf }
         - name: "Lecture 4: Interpretability of learning models"
-          note: "Coming soon"
-          links: []
+          links:
+            - { label: "Slides", url: "/teaching/ISFA/4_cours_XAI.pdf", icon: pdf }
         - name: "Lecture 5: Trustworthy AI and algorithmic bias"
           note: "Coming soon"
           links: []
