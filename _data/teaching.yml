@@ -252,7 +252,7 @@
   id: isfa
   summary: >-
     A full data-science track for actuarial students: statistical learning,
-    GLMs, ensembles, interpretability and trustworthy AI.
+    GLMs, ensembles, interpretability, trustworthy AI and unsupervised methods.
     Also taught at ENSEA Abidjan.
   courses:
     - title: "Data Science: lectures"
@@ -272,6 +272,9 @@
           links:
             - { label: "Slides", url: "/teaching/ISFA/4_cours_XAI.pdf", icon: pdf }
         - name: "Lecture 5: Trustworthy AI and algorithmic bias"
+          note: "Coming soon"
+          links: []
+        - name: "Lecture 6: Unsupervised learning"
           note: "Coming soon"
           links: []
         - name: "Research project briefs"
