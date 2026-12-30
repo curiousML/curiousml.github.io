@@ -28,7 +28,7 @@
   kind: journal
   topics: [fairness, "federated learning"]
   featured: true
-  url: https://arxiv.org/abs/2602.18870
+  url: https://openreview.net/forum?id=lzLv2xQUHM
   abstract: >-
     Auditing demographic parity when data sit in separate silos that cannot be
     pooled. Disparity is measured as a Wasserstein-Fréchet variance between
@@ -37,6 +37,7 @@
     single round, with an O(1/k) discretisation bias and finite-sample
     guarantees.
   links:
+    - { label: "OpenReview", url: "https://openreview.net/forum?id=lzLv2xQUHM", icon: link }
     - { label: "arXiv", url: "https://arxiv.org/abs/2602.18870", icon: link }
     - { label: "PDF", url: "https://arxiv.org/pdf/2602.18870", icon: pdf }
 
