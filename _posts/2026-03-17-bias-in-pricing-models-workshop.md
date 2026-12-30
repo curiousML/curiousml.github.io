@@ -8,12 +8,12 @@ lede: >-
 categories: ["Trustworthy AI"]
 tags: [Fairness, Insurance, Pricing]
 glyph: "⚖"
+image: /images/covers/iard-2026-workshop.jpg
+image_alt: >-
+  François Hu presenting next to Eliott Pradat, in front of a slide on equal
+  opportunity titled "Autre métrique : Égalité des Chances".
+image_caption: "Presenting with Eliott Pradat at the Journées IARD 2026 of the Institut des actuaires."
 ---
-
-<!--
-  Written from the LinkedIn post of 17 March 2026 about the workshop at the
-  Journées IARD 2026. Add the slides or a photo here if they become available.
--->
 
 At the Journées IARD 2026 of the Institut des actuaires, I co-led a workshop
 with Eliott Pradat titled *Données, modèles et équité : comment aborder les
@@ -41,6 +41,12 @@ price at the same risk, the same distribution of prices across groups, the
 same accuracy for everyone. They are not compatible in general, and which one
 applies depends on the use and on the law. Choosing it is a decision, and it is
 better made explicitly than by default.
+
+In the workshop we did not stop at demographic parity. The slide in the photo
+above looks at equal opportunity: the base model ranks at-risk individuals
+correctly noticeably more often for men than for women, and the correction
+rebalances these rates of correct predictions between the two groups. The same
+methodology extends to predictive parity.
 
 ## Going further
 

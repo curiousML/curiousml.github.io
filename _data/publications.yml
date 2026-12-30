@@ -1,8 +1,43 @@
 # Publications.
-# kind: journal | conference | preprint | thesis
+# kind: journal | conference | preprint | report | thesis
 # topics: used by the filter buttons on /research/ (lowercase, comma-free)
 # featured: shown on the home page
 # link icons: pdf | code | link | slides | data
+
+- year: 2027
+  title: "Localized distributional fairness for regression"
+  authors: [A. Charpentier, C. Denis, R. Elie, M. Hebiri, "F. Hu"]
+  venue: "AAAI 2027"
+  kind: conference
+  topics: [fairness, theory]
+  featured: true
+  url: https://arxiv.org/abs/2603.25224
+  abstract: >-
+    Demographic parity enforced only at selected quantiles or cutoffs instead
+    of over the whole score distribution: a convex dual characterisation of the
+    optimal fair regressor, a post-processing step learned from unlabeled data,
+    and finite-sample guarantees. Only scores near the cutoffs move.
+  links:
+    - { label: "arXiv", url: "https://arxiv.org/abs/2603.25224", icon: link }
+    - { label: "Blog post", url: "/blog/fairness-only-where-it-matters/", icon: link }
+
+- year: 2026
+  title: "Model governance/ethics for GenAI models: practical guide and educational handbook"
+  authors: [A. Boumezoued, "F. Hu", C. Sikorski, B. Tierny]
+  venue: "Society of Actuaries Research Institute"
+  kind: report
+  topics: ["generative ai", governance, insurance]
+  featured: false
+  url: https://www.soa.org/resources/research-reports/2026/model-gov-ethics-for-gen-ai/
+  abstract: >-
+    A practical guide and educational handbook on governing generative AI in
+    insurance: the regulatory and ethical landscape, a governance checklist
+    along the AI lifecycle, validation and safety of LLM systems, and three
+    case studies.
+  links:
+    - { label: "PDF", url: "https://www.soa.org/globalassets/assets/files/resources/research-report/2026/model-gov-ethics-for-gen-ai.pdf", icon: pdf }
+    - { label: "SOA page", url: "https://www.soa.org/resources/research-reports/2026/model-gov-ethics-for-gen-ai/", icon: link }
+    - { label: "Blog post", url: "/blog/governing-generative-ai/", icon: link }
 
 - year: 2025
   title: "EquiPy: sequential fairness using optimal transport in Python"
