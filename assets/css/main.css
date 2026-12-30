@@ -232,7 +232,14 @@ h1, h2, h3, h4 {
   line-height: 1.6;
 }
 .prose pre code { background: none; border: 0; padding: 0; font-size: inherit; }
-.prose img { border-radius: var(--radius-sm); border: 1px solid var(--rule); }
+.prose img {
+  width: auto;
+  max-width: 100%;
+  max-height: 30rem;
+  margin-inline: auto;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--rule);
+}
 .prose figure figcaption,
 .prose img + em {
   display: block;
@@ -878,8 +885,17 @@ body.nav-open .nav-toggle__close { display: block; }
 }
 .page-head--post { padding-bottom: 1.5rem; }
 
-.post__hero { margin-bottom: 2.5rem; }
-.post__hero img { width: 100%; border-radius: var(--radius); border: 1px solid var(--rule); }
+/* Header image: kept to the text column, never upscaled, height capped so
+   square or portrait photos do not fill the screen. */
+.post__hero { max-width: var(--wrap-text); margin: 0 auto 2.5rem; }
+.post__hero img {
+  width: auto;
+  max-width: 100%;
+  max-height: min(26rem, 60vh);
+  margin-inline: auto;
+  border-radius: var(--radius);
+  border: 1px solid var(--rule);
+}
 .post__hero figcaption { font-size: var(--step--1); color: var(--ink-faint); margin-top: .7rem; text-align: center; }
 
 .post__foot { margin-top: 3.5rem; padding-top: 2rem; border-top: 1px solid var(--rule); }

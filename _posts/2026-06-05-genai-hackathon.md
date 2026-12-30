@@ -2,7 +2,7 @@
 title: "Accurate, cheap, low-carbon: 36 hours of RAG"
 date: 2026-06-05
 lede: >-
-  A generative AI hackathon with Milliman and Université Gustave Eiffel, where
+  A generative AI hackathon at Université Gustave Eiffel, where
   the assistant had to answer actuarial questions accurately, cheaply and with a
   small carbon footprint. All three at once, or it did not score.
 categories: ["NLP & LLMs"]
@@ -99,14 +99,14 @@ and the evaluation, and mentored teams across both days. Students came from
 three different profiles by design, data science, actuarial science and software
 engineering, because no one of them covers the four axes the task needs.
 
-None of it runs on one person. On the Milliman side: Quincy Hsieh on
+None of it runs on one person. On the organising side: Quincy Hsieh on
 infrastructure, Alexandre Ren on scoring and the leaderboard, Bertille Tierny
 and Muhammad Umer mentoring, Chloé Rolland on organisation and communication. On
 the Gustave Eiffel side, the jury and teaching staff: Thierry Jeantheau, Mohamed
 Hebiri, Claire Lacour, Thomas Bonis, Jacques Printems and Florian Valade.
 
-Announcements from
-[Milliman France](https://www.linkedin.com/posts/fran%C3%A7ois-hu-9b6295136_activity-7469737874192670720-pgbJ)
+Announcements on LinkedIn, from
+[the organising team](https://www.linkedin.com/posts/fran%C3%A7ois-hu-9b6295136_activity-7469737874192670720-pgbJ)
 and the
 [master's programme](https://www.linkedin.com/posts/fran%C3%A7ois-hu-9b6295136_activity-7469716779620081664-lTD1).
 
