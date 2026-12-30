@@ -1,17 +1,4 @@
 # Career timeline, most recent first.
-- period: "Since 2025"
-  role: "Associate Professor in AI and Actuarial Science"
-  org: "ISFA, Université Claude Bernard Lyon 1"
-  org_url: https://isfa.univ-lyon1.fr/
-  location: "Lyon"
-  summary: >-
-    Teaching and research at the Institut de Science Financière et d'Assurances,
-    at the meeting point of artificial intelligence and actuarial science.
-  highlights:
-    - "Research on trustworthy AI and statistical learning for insurance."
-    - "Lecturing on data science and actuarial machine learning in the MSc in Actuarial Science."
-    - "Supervising student research projects at ISFA and ENSEA Abidjan."
-
 - period: "Since 2026"
   role: "Lead AI Researcher"
   org: "Ekimetrics"
@@ -24,6 +11,19 @@
     - "Bring statistical and Bayesian methods to the AI division's work."
     - "Generative AI research and applications."
     - "Responsible AI for social good."
+
+- period: "Since 2025"
+  role: "Associate Professor in AI and Actuarial Science"
+  org: "ISFA, Université Claude Bernard Lyon 1"
+  org_url: https://isfa.univ-lyon1.fr/
+  location: "Lyon"
+  summary: >-
+    Teaching and research at the Institut de Science Financière et d'Assurances,
+    at the meeting point of artificial intelligence and actuarial science.
+  highlights:
+    - "Research on trustworthy AI and statistical learning for insurance."
+    - "Lecturing on data science and actuarial machine learning in the MSc in Actuarial Science."
+    - "Supervising student research projects at ISFA and ENSEA Abidjan."
 
 - period: "2024 to 2026"
   role: "Head of the R&D AI Lab"
