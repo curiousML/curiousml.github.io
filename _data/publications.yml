@@ -22,6 +22,60 @@
     - { label: "Blog post", url: "/blog/fairness-only-where-it-matters/", icon: link }
 
 - year: 2026
+  title: "Federated measurement of demographic disparities from quantile sketches"
+  authors: [A. Charpentier, "A. Fernandes Machado", "O. Côté", "F. Hu"]
+  venue: "Transactions on Machine Learning Research (TMLR)"
+  kind: journal
+  topics: [fairness, "federated learning"]
+  featured: true
+  url: https://arxiv.org/abs/2602.18870
+  abstract: >-
+    Auditing demographic parity when data sit in separate silos that cannot be
+    pooled. Disparity is measured as a Wasserstein-Fréchet variance between
+    group score distributions and split into selection effects and cross-silo
+    heterogeneity. Each silo sends only group counts and a quantile sketch, in a
+    single round, with an O(1/k) discretisation bias and finite-sample
+    guarantees.
+  links:
+    - { label: "arXiv", url: "https://arxiv.org/abs/2602.18870", icon: link }
+    - { label: "PDF", url: "https://arxiv.org/pdf/2602.18870", icon: pdf }
+
+- year: 2026
+  title: "Decomposing direct and indirect biases in linear models under demographic parity constraint"
+  authors: [B. Tierny, A. Charpentier, "F. Hu"]
+  venue: "AAAI 2026"
+  kind: conference
+  topics: [fairness, interpretability]
+  featured: false
+  url: https://arxiv.org/abs/2511.11294
+  abstract: >-
+    A post-processing framework for any linear model that splits the bias into
+    a direct part, from the sensitive attribute, and an indirect part, from
+    correlated features, and shows analytically how demographic parity changes
+    each coefficient, without retraining.
+  links:
+    - { label: "arXiv", url: "https://arxiv.org/abs/2511.11294", icon: link }
+    - { label: "AAAI proceedings", url: "https://doi.org/10.1609/aaai.v40i31.39793", icon: link }
+
+- year: 2026
+  title: "Direct and indirect discrimination in generalized linear models"
+  authors: [B. Tierny, A. Charpentier, "F. Hu"]
+  venue: "arXiv preprint"
+  kind: preprint
+  topics: [fairness, insurance, interpretability]
+  featured: false
+  url: https://arxiv.org/abs/2606.23116
+  abstract: >-
+    A moment-based decomposition of group disparities in fitted GLM
+    predictions: direct, indirect, interaction and structural channels, plus
+    two curvature terms from the inverse link, with explicit formulas for
+    logistic, Poisson and Tweedie models. Illustrated on medical expenditure
+    survey data.
+  links:
+    - { label: "arXiv", url: "https://arxiv.org/abs/2606.23116", icon: link }
+    - { label: "Blog post", url: "/blog/eca-2026-bias-diagnostics/", icon: link }
+
+- year: 2026
   title: "Model governance/ethics for GenAI models: practical guide and educational handbook"
   authors: [A. Boumezoued, "F. Hu", C. Sikorski, B. Tierny]
   venue: "Society of Actuaries Research Institute"
@@ -56,9 +110,71 @@
     - { label: "GitHub", url: "https://github.com/equilibration/equipy", icon: code }
 
 - year: 2024
-  title: "Fairness guarantee in multi-class classification"
+  title: "Post-calibration techniques: balancing calibration and score distribution alignment"
+  authors: ["A. Fernandes Machado", A. Charpentier, E. Flachaire, E. Gallic, "F. Hu"]
+  venue: "NeurIPS 2024 Workshop on Bayesian Decision-making and Uncertainty"
+  kind: conference
+  topics: [calibration]
+  featured: false
+  url: https://neurips.cc/virtual/2024/98915
+  abstract: >-
+    Platt scaling, beta calibration and isotonic regression improve standard
+    calibration metrics, but they can widen the gap between the score
+    distribution and the true distribution of event probabilities.
+  links:
+    - { label: "NeurIPS", url: "https://neurips.cc/virtual/2024/98915", icon: link }
+    - { label: "Code & notebooks", url: "https://fer-agathe.github.io/scores-classif-recalibration", icon: code }
+
+- year: 2024
+  title: "Probabilistic scores of classifiers, calibration is not enough"
+  authors: ["A. Fernandes Machado", A. Charpentier, E. Flachaire, E. Gallic, "F. Hu"]
+  venue: "arXiv preprint"
+  kind: preprint
+  topics: [calibration]
+  featured: false
+  url: https://arxiv.org/abs/2408.03421
+  abstract: >-
+    Tuning tree-based models to minimise the KL divergence between predicted
+    scores and true probabilities, rather than a calibration metric, gives
+    better alignment without a significant loss in performance, on 10 UCI
+    datasets and simulations.
+  links:
+    - { label: "arXiv", url: "https://arxiv.org/abs/2408.03421", icon: link }
+
+- year: 2024
+  title: "From uncertainty to precision: enhancing binary classifier performance through calibration"
+  authors: ["A. Fernandes Machado", A. Charpentier, E. Flachaire, E. Gallic, "F. Hu"]
+  venue: "arXiv preprint"
+  kind: preprint
+  topics: [calibration]
+  featured: false
+  url: https://arxiv.org/abs/2402.07790
+  abstract: >-
+    How sensitive calibration measures are to distorted scores, a Local
+    Calibration Score, and local regression as a recalibration tool, applied to
+    credit default prediction.
+  links:
+    - { label: "arXiv", url: "https://arxiv.org/abs/2402.07790", icon: link }
+
+- year: 2024
+  title: "Geospatial disparities: a case study on real estate prices in Paris"
+  authors: ["A. Fernandes Machado", "F. Hu", P. Ratz, E. Gallic, A. Charpentier]
+  venue: "arXiv preprint"
+  kind: preprint
+  topics: [fairness, calibration]
+  featured: false
+  url: https://arxiv.org/abs/2401.16197
+  abstract: >-
+    How the level of geographic aggregation can create redlining-like
+    disparities and calibration errors, with fairness definitions extended to
+    ordinal regression with spatial attributes, on Parisian real estate data.
+  links:
+    - { label: "arXiv", url: "https://arxiv.org/abs/2401.16197", icon: link }
+
+- year: 2024
+  title: "Fairness guarantees in multi-class classification with demographic parity"
   authors: [C. Denis, R. Elie, M. Hebiri, "F. Hu"]
-  venue: "Journal of Machine Learning Research (JMLR)"
+  venue: "Journal of Machine Learning Research (JMLR), 25(130):1–46"
   kind: journal
   topics: [fairness, theory]
   featured: true

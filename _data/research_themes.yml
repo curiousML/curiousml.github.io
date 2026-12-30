@@ -3,7 +3,7 @@
     Optimal-transport methods that correct discrimination in predictive models,
     for one sensitive attribute or several at once, with statistical guarantees
     on what accuracy that costs.
-  keywords: [Wasserstein barycenters, demographic parity, multi-class, EquiPy]
+  keywords: [Wasserstein barycenters, demographic parity, multi-class, federated auditing, EquiPy]
 
 - title: "Trustworthy AI for insurance"
   summary: >-
