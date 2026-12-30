@@ -8,6 +8,11 @@ lede: >-
 categories: ["NLP & LLMs"]
 tags: [LLMs, RAG, MLOps, Insurance]
 glyph: "◉"
+image: /images/covers/congres-actuaires-2026-llm.jpg
+image_alt: >-
+  The four speakers on stage in front of a full room, below a slide titled
+  "Versioning et monitoring avec MLflow".
+image_caption: "Our session at the 25th Congrès des Actuaires."
 ---
 
 <!--
